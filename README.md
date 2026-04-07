@@ -73,15 +73,15 @@ This project analyzes Nashville housing data to uncover insights into property p
 
 ### Executive Summary
 
-(Add Screenshot Here)
+![Executive Summary](https://raw.githubusercontent.com/dhrusingal/Nashville_Housing/main/Page_1.png)
 
 ### Property Insights
 
-(Add Screenshot Here)
+![Executive Summary](https://raw.githubusercontent.com/dhrusingal/Nashville_Housing/main/Page_1.png)
 
 ### Location Insights
 
-(Add Screenshot Here)
+![Location Insights](https://raw.githubusercontent.com/dhrusingal/Nashville_Housing/main/Page_3.png)
 
 ---
 
